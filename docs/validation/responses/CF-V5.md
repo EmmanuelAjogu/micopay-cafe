@@ -2,7 +2,7 @@
 
 - **Issue:** #14
 - **Country / general region:** Nigeria
-- **Did you run the demo locally?**
+- **Did you run the demo locally?** No.
 
 ## 1. First read — what do you think it is?
 
@@ -22,7 +22,7 @@ My later answers:
 ## 2. After the full README — what did you get wrong?
 
 - What did you misunderstand in step 1, or what surprised you?
-  >
+  > The strongest detail is how it links the delivery’s weight, price and deductions to a verifiable payment receipt.
 - What is still unclear?
   > I don't have any step that seems confusing.
 
@@ -44,9 +44,9 @@ My later answers:
 - **How useful does it look to you?** 1 (not at all) – 5 (very). Why?
   > 3, because I can see that it could really be helpful to people who would use it.
 - What is the most valuable part?
-  > Not separately assessed. My stated benefit is that making payments would be easier with MicoPay Café.
+  > Making payments would be easier with MicoPay Café.
 - What is missing?
-  >
+  > The README explains the technical protection against duplicate payments, but the everyday support process is less clear.
 - What would stop you (or the person in your issue's role) from using it?
   > Me personally, I wouldn't hesitate to use it.
 
@@ -55,7 +55,7 @@ My later answers:
 The README describes a planned connection for receiving payments in the MicoPay app and cashing out with an agent.
 
 - Does that connection make the product more useful to you? What would it change for you?
-  >
+  > Receiving a digital payment and being able to cash out at the same buying point could make it more practical. Its usefulness would depend on accessible agents, available cash and clear fees.
 
 ## 6. What confused you
 
@@ -69,7 +69,7 @@ The README describes a planned connection for receiving payments in the MicoPay 
 - Why would they switch to this, or not?
   > Me personally, I wouldn't hesitate to use it, and I think making payments would be easier.
 - What would it have to do much better than the current option?
-  >
+  > its strongest advantage should be **explaining and proving the payment**: the weight, agreed price, deductions and confirmed receipt together. To justify switching, that process should also be easy to use and resolve problems
 
 ## 8. Ideas
 
