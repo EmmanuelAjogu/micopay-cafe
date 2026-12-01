@@ -2,7 +2,7 @@
 
 - **Issue:** #14
 - **Country / general region:** Nigeria
-- **Did you run the demo locally?** Limited frontend-only preview, run with assistant help on Windows desktop in headless Google Chrome 158.0.8127.37 at 1366 x 768, using commit `b56fbb8133f29b5701afd1b591e99878347f4dd1`. The payment page and navigation rendered, but producers and balance could not load. The required MicoPay testnet issuer key was unavailable, so the seeded backend and payment flow were not run.
+- **Did you run the demo locally?** Limited frontend-only preview on Windows desktop in headless Google Chrome 158.0.8127.37 at 1366 x 768, using commit `b56fbb8133f29b5701afd1b591e99878347f4dd1`. The payment page and navigation rendered, but producers and balance could not load. The required MicoPay testnet issuer key was unavailable, so the seeded backend and payment flow were not run.
 
 ## 1. First read — what do you think it is?
 
